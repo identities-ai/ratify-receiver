@@ -92,7 +92,7 @@ test("the README names the protocol and managed Verify boundary", () => {
 });
 
 test("the protocol is a peer dependency, so consumers cannot get two copies", () => {
-  assert.equal(packageJson.peerDependencies?.["@identities-ai/ratify-protocol"], "1.0.0-alpha.20");
+  assert.equal(packageJson.peerDependencies?.["@identities-ai/ratify-protocol"], "1.0.0-alpha.22");
   assert.equal(packageJson.dependencies?.["@identities-ai/ratify-protocol"], undefined);
-  assert.equal(packageJson.devDependencies?.["@identities-ai/ratify-protocol"], "1.0.0-alpha.20");
+  assert.equal(packageJson.devDependencies?.["@identities-ai/ratify-protocol"], "1.0.0-alpha.22");
 });
