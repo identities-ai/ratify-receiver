@@ -34,7 +34,7 @@
     "@identities-ai/ratify-protocol": "1.0.0-alpha.22",
     "@types/node": "^26.5.1",
     "tsx": "^4.19.2",
-    "typescript": "^5.7.2"
+    "typescript": "^7.1.2"
   },
   "peerDependencies": {
     "@identities-ai/ratify-protocol": "1.0.0-alpha.22"
